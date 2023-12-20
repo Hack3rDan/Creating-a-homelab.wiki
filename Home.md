@@ -17,5 +17,5 @@ In short I needed an environment to conduct my research without the risk of expo
 # Design
 
 ## Logical Network Diagram
-![Logical Network Diagram.jpg]
+![Logical Network Diagram.jpg](Logical Network Diagram.jpg)
 ## Physical Network Diagram
