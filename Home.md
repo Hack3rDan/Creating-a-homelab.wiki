@@ -18,7 +18,7 @@ In short I needed an environment to conduct my research without the risk of expo
 
 ## Logical Network Diagram
 
-The Home Lab will consist of two VLANs. Lab net and Infected net. Each VLAN will be separated by a pfSense firewall. pfSesne will be configured to allow traffic from labnet to infected net but not the other way. pfSense will be configured with a VPN tunnel to a public VPN serivce. All outbound traffic from lab net OR infected net will be routed through the VPN. Of course pfSense will prevent any device on my home net from talking to anything on infected or lab net. 
+The Home Lab will consist of two VLANs. Lab net and Infected net. Each VLAN will be separated by a pfSense firewall. pfSesne will be configured to allow traffic from labnet to infected net but not the other way. pfSense will be configured with a VPN tunnel to a public VPN serivce. All outbound traffic from lab net OR infected net will be routed through the VPN. Of course pfSense will prevent any device on my home net from talking to anything on infected or lab net. Since all outbound traffic on infected net or lab net will be directed through the VPN tunnel, neither of those VLANs will be able to talk to anything on Home net either. This setup should provide logical separation and isolation of the lab net and infected net to protect my home devices from unintentional infection.
 
 ### Lab net
 
@@ -32,13 +32,17 @@ As it sounds Infected net will be the net where I can run machines of any flavor
 
 ## Physical Network Diagram
 
+One of the requirements was to create this solution without any additional hardware. So we have some decisions to make. I already have a physical server that I plan on utilizing for this setup. Since I don't want to purchase any additional hardware my plan is to run everything on this one server. Its a Debian box that runs some services for my family. Physical separation will be achieved using virtualization. From a security standpoint the physical separation is only as good as the hypervisor. As long as we trust the hypervisor we can trust our separation. The only true separation can be achieved using physically separate hardware, but even that is not perfect.
+
+The hypervisor we are going to use is Virtual Box.
+
 # Implement
 
 ## VirtualBox
 
 ## VPN
 
-The glue that will help protect my home network from anything with labnet or infected net is the VPN.
+The glue that will help protect my home network from anything with lab net or infected net is the VPN.
 
 ## pfSense
 
