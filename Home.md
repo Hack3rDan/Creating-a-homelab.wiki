@@ -15,3 +15,7 @@ Requirements:
 In short I needed an environment to conduct my research without the risk of exposing the rest of my home network to whatever I am working on. Funds for this project are limited, although I have a pretty powerful server, so I wanted to do this without purchasing additional hardware.
 
 # Design
+
+## Logical Network Diagram
+
+## Physical Network Diagram
